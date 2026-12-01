@@ -1,9 +1,11 @@
 {
+  "first": "r39",
   "latest": "r39",
   "releases": [
     {
       "id": "r39",
       "version": "r39",
+      "kind": "HTML 五端联动版",
       "name": "四色蚁迹_HTML五端联动版_r39.zip",
       "date": "2026-12-01",
       "time": "15:01",
@@ -16,176 +18,6 @@
       ],
       "download": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/download/r39/_HTML._r39.zip",
       "release": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/tag/r39"
-    },
-    {
-      "id": "r38",
-      "version": "r38",
-      "name": "兰顿蚂蚁2.0_HTML五端联动版_r38.zip",
-      "date": "2026-11-27",
-      "time": "19:18",
-      "updatedAt": "2026-11-27T19:18:49.462247+08:00",
-      "bytes": 14000564,
-      "changes": [
-        "为手动作答中的选择难度、选题、提交、重置等操作增加确认弹窗。",
-        "取消确认时保留当前状态，自动演示不受确认弹窗干扰。"
-      ],
-      "download": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/download/r38/2.0_HTML._r38.zip",
-      "release": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/tag/r38"
-    },
-    {
-      "id": "r37",
-      "version": "r37",
-      "name": "兰顿蚂蚁2.0_HTML五端联动版_r37.zip",
-      "date": "2026-11-27",
-      "time": "19:13",
-      "updatedAt": "2026-11-27T19:13:11.221867+08:00",
-      "bytes": 13998410,
-      "changes": [
-        "挑战改为正向累计计时，支持一键结束。",
-        "全题正确作答后自动结束；手动锁定不计为答对。"
-      ],
-      "download": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/download/r37/2.0_HTML._r37.zip",
-      "release": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/tag/r37"
-    },
-    {
-      "id": "r36",
-      "version": "r36",
-      "name": "兰顿蚂蚁2.0_HTML五端联动版_r36.zip",
-      "date": "2026-11-27",
-      "time": "18:50",
-      "updatedAt": "2026-11-27T18:50:14.838000+08:00",
-      "bytes": 13998732,
-      "changes": [
-        "自动演示改为随机抢题，模拟选手难度偏好与不同思考、填色、提交间隔。"
-      ],
-      "download": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/download/r36/2.0_HTML._r36.zip",
-      "release": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/tag/r36"
-    },
-    {
-      "id": "r35",
-      "version": "r35",
-      "name": "兰顿蚂蚁2.0_HTML五端联动版_r35.zip",
-      "date": "2026-11-27",
-      "time": "18:47",
-      "updatedAt": "2026-11-27T18:47:27.267415+08:00",
-      "bytes": 13997589,
-      "changes": [
-        "自动作答演示新增0.25×～8×六档速度，实时同步已登录作答端。"
-      ],
-      "download": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/download/r35/2.0_HTML._r35.zip",
-      "release": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/tag/r35"
-    },
-    {
-      "id": "r34",
-      "version": "r34",
-      "name": "兰顿蚂蚁2.0_HTML五端联动版_r34.zip",
-      "date": "2026-11-27",
-      "time": "18:36",
-      "updatedAt": "2026-11-27T18:36:06.119450+08:00",
-      "bytes": 13996674,
-      "changes": [
-        "发题端可开启自动作答演示，作答端自动选题、填色、提交，大屏联动计分。"
-      ],
-      "download": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/download/r34/2.0_HTML._r34.zip",
-      "release": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/tag/r34"
-    },
-    {
-      "id": "r33",
-      "version": "r33",
-      "name": "兰顿蚂蚁2.0_HTML五端联动版_r33.zip",
-      "date": "2026-11-27",
-      "time": "18:10",
-      "updatedAt": "2026-11-27T18:10:42.910925+08:00",
-      "bytes": 13993994,
-      "changes": [
-        "发题端本机预览与环屏蚂蚁播放分离，环屏移动、旋转可独立控制。"
-      ],
-      "download": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/download/r33/2.0_HTML._r33.zip",
-      "release": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/tag/r33"
-    },
-    {
-      "id": "r32",
-      "version": "r32",
-      "name": "兰顿蚂蚁2.0_HTML五端联动版_r32.zip",
-      "date": "2026-11-27",
-      "time": "17:56",
-      "updatedAt": "2026-11-27T17:56:30.192090+08:00",
-      "bytes": 13993292,
-      "changes": [
-        "新增选手最后一次答对用时，发题端显示并可随成绩导出。"
-      ],
-      "download": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/download/r32/2.0_HTML._r32.zip",
-      "release": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/tag/r32"
-    },
-    {
-      "id": "r31",
-      "version": "r31",
-      "name": "兰顿蚂蚁2.0_HTML五端联动版_r31.zip",
-      "date": "2026-11-27",
-      "time": "17:41",
-      "updatedAt": "2026-11-27T17:41:08.013449+08:00",
-      "bytes": 13992511,
-      "changes": [
-        "挑战结束后，作答端显示“挑战结束”。"
-      ],
-      "download": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/download/r31/2.0_HTML._r31.zip",
-      "release": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/tag/r31"
-    },
-    {
-      "id": "r30",
-      "version": "r30",
-      "name": "兰顿蚂蚁2.0_HTML五端联动版_r30.zip",
-      "date": "2026-11-27",
-      "time": "17:33",
-      "updatedAt": "2026-11-27T17:33:21.131911+08:00",
-      "bytes": 13991494,
-      "changes": [
-        "增加挑战总限时设置及到时自动结束。后续r37已替换为累计计时。"
-      ],
-      "download": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/download/r30/2.0_HTML._r30.zip",
-      "release": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/tag/r30"
-    },
-    {
-      "id": "r29",
-      "version": "r29",
-      "name": "兰顿蚂蚁2.0_HTML五端联动版_r29.zip",
-      "date": "2026-11-27",
-      "time": "17:26",
-      "updatedAt": "2026-11-27T17:26:52.551687+08:00",
-      "bytes": 13988667,
-      "changes": [
-        "选手成绩可查看与导出答对题号，排除“成绩大屏”观察者记录。"
-      ],
-      "download": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/download/r29/2.0_HTML._r29.zip",
-      "release": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/tag/r29"
-    },
-    {
-      "id": "r28",
-      "version": "r28",
-      "name": "兰顿蚂蚁2.0_HTML五端联动版_r28.zip",
-      "date": "2026-11-27",
-      "time": "17:21",
-      "updatedAt": "2026-11-27T17:21:56.437026+08:00",
-      "bytes": 13985748,
-      "changes": [
-        "发题端支持编辑选手名单，并新增成绩导出。"
-      ],
-      "download": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/download/r28/2.0_HTML._r28.zip",
-      "release": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/tag/r28"
-    },
-    {
-      "id": "r27",
-      "version": "r27",
-      "name": "兰顿蚂蚁2.0_HTML五端联动版_r27.zip",
-      "date": "2026-11-27",
-      "time": "17:13",
-      "updatedAt": "2026-11-27T17:13:46.195272+08:00",
-      "bytes": 13982943,
-      "changes": [
-        "发题端选手登录状态、题目管理调整到右侧导航，当前题目放到环屏下方。"
-      ],
-      "download": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/download/r27/2.0_HTML._r27.zip",
-      "release": "https://github.com/xinyuyeoh/four-color-ant-releases/releases/tag/r27"
     }
   ]
 }

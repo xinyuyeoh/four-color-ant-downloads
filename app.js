@@ -1,7 +1,7 @@
 'use strict';
 
 const byId = (id) => document.getElementById(id);
-const releasesUrl = 'https://github.com/xinyuyeoh/four-color-ant-releases/releases';
+const latestReleaseUrl = 'https://github.com/xinyuyeoh/four-color-ant-releases/releases/latest';
 
 function element(tag, text, className) {
   const node = document.createElement(tag);
@@ -26,10 +26,10 @@ function changeList(release) {
   return list;
 }
 
-function renderHistory(releases) {
+function renderHistory({ releases, first }) {
   const query = byId('search').value.trim().toLowerCase();
   const matches = releases.filter((release) =>
-    [release.version, release.name, release.date, ...release.changes]
+    [release.version, release.kind, release.name, release.date, ...release.changes]
       .join(' ').toLowerCase().includes(query)
   );
   byId('count').textContent = matches.length + ' 个版本';
@@ -43,10 +43,11 @@ function renderHistory(releases) {
     const actions = element('div');
     const date = element('time', release.date + ' ' + release.time);
     date.dateTime = release.updatedAt;
-    identity.append(element('h3', release.version), date);
+    const label = release.id === first ? '第一版 · ' + release.kind : release.kind;
+    identity.append(element('h3', release.version), element('span', label, 'tag'), date);
     notes.append(changeList(release), element('p', release.name, 'file-name'));
     actions.append(
-      link(release.download, '下载 ZIP', 'download'),
+      link(release.download, '下载此版本', 'download'),
       element('span', packageSize(release), 'size'),
       link(release.release, 'GitHub 版本详情', 'release-detail'),
     );
@@ -65,21 +66,22 @@ async function loadCatalog() {
   if (!latest) throw new Error('版本目录缺少最新版');
 
   byId('latest').replaceChildren(
-    element('span', '最新版', 'badge'),
+    element('span', latest.id === catalog.first ? '最新版 · 第一版' : '最新版', 'badge'),
     element('h2', latest.version),
+    element('div', latest.kind, 'type'),
     element('p', latest.date + ' ' + latest.time + '（北京时间） · ' + packageSize(latest), 'meta'),
     changeList(latest),
-    link(latest.download, '下载最新版 ZIP', 'download'),
+    link(latest.download, '下载最新版', 'download'),
   );
   byId('updated').textContent = '最近改动 ' + latest.date;
-  byId('search').addEventListener('input', () => renderHistory(catalog.releases));
-  renderHistory(catalog.releases);
+  byId('search').addEventListener('input', () => renderHistory(catalog));
+  renderHistory(catalog);
 }
 
 loadCatalog().catch(() => {
   byId('latest').replaceChildren(
     element('p', '版本目录暂时无法读取。'),
-    link(releasesUrl, '在 GitHub 查看版本', 'download'),
+    link(latestReleaseUrl, '在 GitHub 查看最新版', 'download'),
   );
   byId('count').textContent = '版本加载失败';
 });
