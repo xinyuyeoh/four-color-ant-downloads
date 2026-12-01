@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>四色蚁迹 · HTML 版下载</title>
+  <meta name="description" content="下载四色蚁迹 HTML 五端联动版，查看版本改动和历史记录。">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><span class="logo" aria-hidden="true">蚁</span><span>四色蚁迹</span></a>
+    <nav aria-label="主要导航">
+      <a href="#versions">历史版本</a>
+      <a href="https://github.com/xinyuyeoh/four-color-ant-releases/releases">GitHub 发布</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="download-title">
+      <div>
+        <p class="eyebrow">四色蚁迹</p>
+        <h1 id="download-title">HTML 五端联动版</h1>
+        <p class="intro">选择版本，下载完整程序包。安装包托管在私有 GitHub 仓库，下载时请登录有权限的 GitHub 账号。</p>
+        <a class="subtle-link" href="#usage">查看启动说明</a>
+      </div>
+      <aside class="latest" id="latest" aria-live="polite">
+        <p>正在读取最新版本…</p>
+      </aside>
+    </section>
+    <section id="versions" aria-labelledby="versions-title">
+      <div class="section-title">
+        <h2 id="versions-title">历史版本</h2>
+        <span id="count" aria-live="polite"></span>
+      </div>
+      <div class="filters">
+        <span>改动日期按北京时间显示</span>
+        <label class="search"><span>搜索</span><input id="search" type="search" placeholder="版本号或改动关键词"></label>
+      </div>
+      <div id="releases"></div>
+      <p id="empty" hidden>没有找到匹配的版本。</p>
+      <noscript><p>请启用 JavaScript，或前往 <a class="subtle-link" href="https://github.com/xinyuyeoh/four-color-ant-releases/releases">GitHub 发布页</a>查看版本。</p></noscript>
+    </section>
+    <section id="usage" class="usage" aria-labelledby="usage-title">
+      <h2 id="usage-title">下载安装后</h2>
+      <div>
+        <p>完整解压后，在发题电脑运行包内对应系统的服务器启动文件，并保持服务器窗口运行。其他设备打开对应的 HTML 页面，按包内说明连接发题电脑的局域网 IP 和端口。</p>
+        <p>更换版本前请先关闭旧版服务器。各版本的启动要求以该安装包内的说明为准。</p>
+      </div>
+    </section>
+  </main>
+  <footer><strong>四色蚁迹</strong><span id="updated"></span></footer>
+</body>
+</html>
