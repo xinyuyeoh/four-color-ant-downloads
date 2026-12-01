@@ -58,10 +58,16 @@ function renderHistory({ releases, first }) {
   byId('releases').replaceChildren(fragment);
 }
 
-async function loadCatalog() {
+async function readCatalog() {
+  const embedded = byId('release-catalog')?.textContent.trim();
+  if (embedded) return JSON.parse(embedded);
   const response = await fetch('releases.json', { cache: 'no-store' });
   if (!response.ok) throw new Error('版本信息无法读取');
-  const catalog = await response.json();
+  return response.json();
+}
+
+async function loadCatalog() {
+  const catalog = await readCatalog();
   const latest = catalog.releases.find((release) => release.id === catalog.latest);
   if (!latest) throw new Error('版本目录缺少最新版');
 
